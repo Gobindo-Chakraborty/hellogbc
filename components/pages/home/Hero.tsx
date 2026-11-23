@@ -14,8 +14,8 @@ export default function Hero() {
       className="mx-auto mt-12.5 w-11/12 max-w-290.25 pt-12.5 sm:mt-20 sm:pt-16"
       id="home"
     >
-      <div className="flex items-end gap-15">
-        <div className="relative mx-auto w-11/12 max-w-116.5">
+      <div className="sm:flex sm:items-end sm:gap-15">
+        <div className="relative mx-auto max-w-116.5">
           <div className="bg-gradient-blur absolute -z-10 mt-[53.87%] h-[67.53%] min-w-full rounded-full blur-[100px]"></div>
           <Image
             className="bg-primary-bg"
@@ -26,7 +26,7 @@ export default function Hero() {
           />
         </div>
 
-        <div className="mx-auto mt-12.5 w-11/12 pl-0.5 sm:w-auto">
+        <div className="mx-auto mt-12.5 pl-0.5 sm:w-auto">
           <p className="text-light-blue text-xl font-medium sm:text-2xl">
             Hello, I’m
           </p>
@@ -94,7 +94,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="border-secondary-border mx-auto mt-12.5 w-11/12 rounded-[10px] border border-l-5 py-4.25 pr-1.75 pl-4.5 sm:mt-17.5 sm:w-full sm:py-5.75 sm:pr-4 sm:pl-7.5">
+      <div className="border-secondary-border mx-auto mt-12.5 rounded-[10px] border border-l-5 py-4.25 pr-1.75 pl-4.5 sm:mt-17.5 sm:w-full sm:py-5.75 sm:pr-4 sm:pl-7.5">
         <p className="text-secondary-text text-[13px] leading-[150%] sm:text-[20px]">
           I’ve an 18 letters long name and it’s hard to spell. But you can call
           me <span className="text-status-text font-bold">Gobi</span> or in
