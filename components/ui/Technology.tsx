@@ -5,9 +5,11 @@ type TechnologyProps = {
 
 export default function Technology({ Path, name }: TechnologyProps) {
   return (
-    <span className="bg-soft-light-bg border-secondary-border flex w-max shrink-0 items-center gap-1.25 rounded-full border px-2.25 py-1.5">
-      <Path className="h-3 w-auto" />
-      <span className="text-primary-text text-[10px] font-medium">{name}</span>
+    <span className="bg-soft-light-bg border-secondary-border flex w-max shrink-0 items-center gap-1.25 rounded-full border px-2.25 py-1.5 sm:gap-2.5 sm:px-3.75 sm:py-1.75">
+      <Path className="h-3 w-auto sm:h-4.75" />
+      <span className="text-primary-text text-[10px] font-medium sm:text-[14px]">
+        {name}
+      </span>
     </span>
   );
 }

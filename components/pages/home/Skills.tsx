@@ -24,25 +24,27 @@ import Vitest from "@/components/icons/Vitest";
 
 export default function Skills() {
   return (
-    <section className="mx-auto mt-25 mb-24.25 w-11/12" id="skills">
-      <p className="text-light-blue text-[13px] uppercase">Skills</p>
-      <h2 className="text-light-text mt-2.5 text-[15px] font-bold">
+    <section className="mx-auto w-11/12" id="skills">
+      <p className="text-light-blue text-[13px] uppercase sm:text-[20px]">
+        Skills
+      </p>
+      <h2 className="text-light-text mt-2.5 text-[15px] font-bold sm:text-[28px]">
         Technologies and tools I work with
       </h2>
-      <p className="text-primary-text mt-3.75 leading-[150%]">
+      <p className="text-primary-text mt-3.75 max-w-149 leading-[150%] sm:text-[20px]">
         Beyond coding, I work with tools like Figma and Adobe software to create
         better user experiences and visual designs.
       </p>
-      <div className="mt-10">
-        <div className="flex gap-2.5">
-          <div className="bg-bright-light-bg inline-block self-start rounded-[10px] px-3.25 py-3.5">
-            <FrontendIcon className="text-primary-text h-auto w-6.5" />
+      <div className="mt-10 sm:mt-15">
+        <div className="flex gap-2.5 sm:gap-4.5">
+          <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
+            <FrontendIcon className="text-primary-text h-auto w-6.5 sm:w-8.25" />
           </div>
           <div>
-            <h3 className="text-light-text text-[13px] font-semibold">
+            <h3 className="text-light-text text-[13px] font-semibold sm:text-[17px]">
               Frontend
             </h3>
-            <div className="mt-2.5 flex flex-wrap gap-2.5">
+            <div className="mt-2.5 flex flex-wrap gap-2.5 sm:mt-3 sm:gap-3">
               <Technology Path={HTML} name="HTML" aria-label="HTML" />
               <Technology Path={CSS} name="CSS" aria-label="CSS" />
               <Technology
@@ -66,15 +68,15 @@ export default function Skills() {
           </div>
         </div>
 
-        <div className="mt-8.75 flex gap-2.5">
-          <div className="bg-bright-light-bg inline-block self-start rounded-[10px] px-3.25 py-3.5">
-            <BackendIcon className="text-primary-text h-6.25 w-auto" />
+        <div className="mt-8.75 flex gap-2.5 sm:mt-7.5 sm:gap-4.5">
+          <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
+            <BackendIcon className="text-primary-text h-6.25 w-auto sm:h-7.75" />
           </div>
           <div>
-            <h3 className="text-light-text text-[13px] font-semibold">
+            <h3 className="text-light-text text-[13px] font-semibold sm:text-[17px]">
               Backend & Database
             </h3>
-            <div className="mt-2.5 flex flex-wrap gap-2.5">
+            <div className="mt-2.5 flex flex-wrap gap-2.5 sm:mt-3 sm:gap-3">
               <Technology Path={NodeJS} name="NodeJS" aria-label="NodeJS" />
               <Technology
                 Path={ExpressJS}
@@ -86,15 +88,15 @@ export default function Skills() {
           </div>
         </div>
 
-        <div className="mt-8.75 flex gap-2.5">
-          <div className="bg-bright-light-bg inline-block self-start rounded-[10px] px-3.25 py-3.5">
-            <OtherToolsIcon className="text-primary-text h-auto w-5.75" />
+        <div className="mt-8.75 flex gap-2.5 sm:mt-7.5 sm:gap-4.5">
+          <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
+            <OtherToolsIcon className="text-primary-text h-auto w-5.75 sm:w-7" />
           </div>
           <div>
-            <h3 className="text-light-text text-[13px] font-semibold">
+            <h3 className="text-light-text text-[13px] font-semibold sm:text-[17px]">
               Tools & Others
             </h3>
-            <div className="mt-2.5 flex flex-wrap gap-2.5">
+            <div className="mt-2.5 flex flex-wrap gap-2.5 sm:mt-3 sm:gap-3">
               <Technology
                 Path={Git}
                 name="Git & GitHub"
