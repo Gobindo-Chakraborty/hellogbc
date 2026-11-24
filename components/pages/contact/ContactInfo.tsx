@@ -6,11 +6,11 @@ import MailFill from "@/components/icons/MailFill";
 export default function ContactInfo() {
   return (
     <section className="pl-1.25 sm:pl-0">
-      <h2 className="text-light-text text-[24px] font-bold sm:text-[38px]">
+      <h2 className="text-light-text text-[24px] font-bold whitespace-nowrap sm:text-[38px]">
         Let’s Work <span className="text-light-blue">Together</span>
       </h2>
       <ul className="mt-10 flex flex-col gap-7.5 sm:mt-12.5 sm:gap-10">
-        <li className="flex items-start gap-3 sm:gap-12.5">
+        <li className="flex items-start gap-3 sm:gap-6.25">
           <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
             <MailFill className="text-light-blue-soft h-auto w-4.75 sm:w-6.25" />
           </div>
@@ -30,7 +30,7 @@ export default function ContactInfo() {
           </div>
         </li>
 
-        <li className="flex items-start gap-3 sm:gap-12.5">
+        <li className="flex items-start gap-3 sm:gap-6.25">
           <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
             <LocationFill className="text-light-blue-soft h-auto w-4 sm:w-5" />
           </div>
@@ -47,7 +47,7 @@ export default function ContactInfo() {
           </div>
         </li>
 
-        <li className="flex items-start gap-3 sm:gap-12.5">
+        <li className="flex items-start gap-3 sm:gap-6.25">
           <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
             <LinkedinFill className="text-light-blue-soft h-auto w-4.5 sm:w-6.25" />
           </div>
@@ -66,7 +66,7 @@ export default function ContactInfo() {
           </div>
         </li>
 
-        <li className="flex items-start gap-3 sm:gap-12.5">
+        <li className="flex items-start gap-3 sm:gap-6.25">
           <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
             <GithubFill className="text-light-blue-soft h-auto w-5.5 sm:w-6.5" />
           </div>
