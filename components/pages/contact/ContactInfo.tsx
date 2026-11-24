@@ -5,58 +5,58 @@ import MailFill from "@/components/icons/MailFill";
 
 export default function ContactInfo() {
   return (
-    <section className="mx-auto mt-12.5 w-11/12 pt-12.5 pl-1.25">
-      <h2 className="text-light-text text-[24px] font-bold">
+    <section className="pl-1.25 sm:pl-0">
+      <h2 className="text-light-text text-[24px] font-bold sm:text-[38px]">
         Let’s Work <span className="text-light-blue">Together</span>
       </h2>
-      <ul className="mt-10 flex flex-col gap-7.5">
-        <li className="flex items-start gap-3">
-          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border">
-            <MailFill className="text-light-blue-soft h-3.75 w-4.75" />
+      <ul className="mt-10 flex flex-col gap-7.5 sm:mt-12.5 sm:gap-10">
+        <li className="flex items-start gap-3 sm:gap-12.5">
+          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
+            <MailFill className="text-light-blue-soft h-auto w-4.75 sm:w-6.25" />
           </div>
-          <div className="flex flex-col gap-1.25">
+          <div className="flex flex-col gap-1.25 sm:gap-1.75">
             <p className="text-light-blue-soft leading-[100%] font-medium">
               Email
             </p>
             <a
-              className="text-primary-text text-[12px] font-medium"
+              className="text-primary-text text-[12px] font-medium sm:text-base"
               href="mailto:gobindochakraborty108@gmail.com"
             >
               gobindochakraborty108@gmail.com
             </a>
-            <p className="text-secondary-text text-[10px]">
+            <p className="text-secondary-text text-[10px] sm:-mt-0.5 sm:text-[14px]">
               (Usually replies within 24 hours)
             </p>
           </div>
         </li>
 
-        <li className="flex items-start gap-3">
-          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border">
-            <LocationFill className="text-light-blue-soft h-5.25 w-4" />
+        <li className="flex items-start gap-3 sm:gap-12.5">
+          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
+            <LocationFill className="text-light-blue-soft h-auto w-4 sm:w-5" />
           </div>
-          <div className="flex flex-col gap-1.25">
+          <div className="flex flex-col gap-1.25 sm:gap-1.75">
             <p className="text-light-blue-soft leading-[100%] font-medium">
               Location
             </p>
-            <p className="text-primary-text text-[12px] font-medium">
+            <p className="text-primary-text text-[12px] font-medium sm:text-base">
               Cumilla, Bangladesh
             </p>
-            <p className="text-secondary-text text-[10px]">
+            <p className="text-secondary-text text-[10px] sm:-mt-0.5 sm:text-[14px]">
               Open to remote work
             </p>
           </div>
         </li>
 
-        <li className="flex items-start gap-3">
-          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border">
-            <LinkedinFill className="text-light-blue-soft h-4.5 w-4.5" />
+        <li className="flex items-start gap-3 sm:gap-12.5">
+          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
+            <LinkedinFill className="text-light-blue-soft h-auto w-4.5 sm:w-6.25" />
           </div>
-          <div className="flex flex-col gap-1.25">
+          <div className="flex flex-col gap-1.25 sm:gap-1.75">
             <p className="text-light-blue-soft leading-[100%] font-medium">
               LinkedIn
             </p>
             <a
-              className="text-primary-text text-[12px] font-medium"
+              className="text-primary-text text-[12px] font-medium sm:text-base"
               href="https://www.linkedin.com/in/gobindo-chakraborty"
               target="_blank"
               rel="noopener noreferrer"
@@ -66,16 +66,16 @@ export default function ContactInfo() {
           </div>
         </li>
 
-        <li className="flex items-start gap-3">
-          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border">
-            <GithubFill className="text-light-blue-soft h-5.5 w-5.5" />
+        <li className="flex items-start gap-3 sm:gap-12.5">
+          <div className="bg-darker-blue-bg border-bright-light-border flex h-10.5 w-10.5 items-center justify-center rounded-lg border sm:h-14.25 sm:w-14.25 sm:rounded-[15px]">
+            <GithubFill className="text-light-blue-soft h-auto w-5.5 sm:w-6.5" />
           </div>
-          <div className="flex flex-col gap-1.25">
+          <div className="flex flex-col gap-1.25 sm:gap-1.75">
             <p className="text-light-blue-soft leading-[100%] font-medium">
               GitHub
             </p>
             <a
-              className="text-primary-text text-[12px] font-medium"
+              className="text-primary-text text-[12px] font-medium sm:text-base"
               href="https://github.com/Gobindo-Chakraborty"
               target="_blank"
               rel="noopener noreferrer"
