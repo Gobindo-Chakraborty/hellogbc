@@ -32,7 +32,7 @@ export default function About() {
       <div className="mt-6.25 flex items-center gap-12.5 sm:mt-7.5 sm:gap-17.5">
         <button
           type="button"
-          className="border-light-blue flex items-center gap-1.25 rounded-xl border-2 py-4 pr-4.25 pl-5.25 sm:gap-2.5 sm:rounded-[20px] sm:px-10.75 sm:py-4.75"
+          className="border-light-blue flex cursor-pointer items-center gap-1.25 rounded-xl border-2 py-4 pr-4.25 pl-5.25 sm:gap-2.5 sm:rounded-[20px] sm:px-10.75 sm:py-4.75"
         >
           <span className="text-primary-text text-[10px] font-semibold sm:text-[17px]">
             Download Resume
