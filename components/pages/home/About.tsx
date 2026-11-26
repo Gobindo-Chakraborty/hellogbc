@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function About() {
   return (
-    <section id="about" className="mx-auto w-11/12">
+    <section id="about" className="mx-auto w-11/12 scroll-mt-24">
       <p className="text-light-blue text-[13px] uppercase sm:text-[20px]">
         About Me
       </p>

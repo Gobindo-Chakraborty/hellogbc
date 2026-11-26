@@ -11,7 +11,7 @@ import MongoDBCircle from "@/components/icons/MongoDBCircle";
 export default function Hero() {
   return (
     <section
-      className="mx-auto mt-12.5 w-11/12 max-w-290.25 pt-12.5 sm:mt-20 sm:pt-16"
+      className="mx-auto mt-12.5 w-11/12 max-w-290.25 scroll-mt-24 pt-12.5 sm:mt-20 sm:pt-16"
       id="home"
     >
       <div className="sm:flex sm:items-end sm:gap-15">

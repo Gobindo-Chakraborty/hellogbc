@@ -24,7 +24,7 @@ import Vitest from "@/components/icons/Vitest";
 
 export default function Skills() {
   return (
-    <section className="mx-auto w-11/12" id="skills">
+    <section className="mx-auto w-11/12 scroll-mt-24" id="skills">
       <p className="text-light-blue text-[13px] uppercase sm:text-[20px]">
         Skills
       </p>
