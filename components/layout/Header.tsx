@@ -24,6 +24,14 @@ export default function Header() {
     setMounted(true);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   const isLightTheme = mounted ? resolvedTheme === "light" : false;
 
   return (
