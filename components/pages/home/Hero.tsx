@@ -14,7 +14,7 @@ export default function Hero() {
       className="mx-auto mt-12.5 w-11/12 max-w-290.25 scroll-mt-24 pt-12.5 sm:mt-20 sm:pt-16"
       id="home"
     >
-      <div className="sm:flex sm:items-end sm:gap-15">
+      <div className="lg:flex lg:items-end lg:gap-15">
         <div className="relative mx-auto max-w-116.5">
           <div className="bg-gradient-blur absolute -z-10 mt-[53.87%] h-[67.53%] min-w-full rounded-full blur-[100px]"></div>
           <Image
