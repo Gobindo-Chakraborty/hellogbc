@@ -10,7 +10,7 @@ export default function About() {
       <p className="text-light-blue text-[clamp(13px,5vw,20px)] uppercase">
         About Me
       </p>
-      <h2 className="text-light-text mt-2.5 text-[clamp(15px,4.5vw,24px)] leading-[150%] font-bold sm:text-[clamp(24px,4vw,38px)] lg:text-[clamp(15px,2vw,38px)]">
+      <h2 className="text-light-text mt-2.5 text-[clamp(15px,4.5vw,24px)] leading-[150%] font-bold sm:text-[clamp(24px,4vw,38px)] lg:text-[clamp(15px,2vw,38px)] 2xl:whitespace-nowrap">
         My Journey & Perspective - Unfiltered
       </h2>
       <p className="text-primary-text mt-3.75 leading-[150%] sm:text-[20px] lg:max-w-158.25 lg:max-2xl:text-[1rem]">
