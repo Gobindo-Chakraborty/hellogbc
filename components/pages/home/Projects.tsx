@@ -33,7 +33,7 @@ export default function Projects() {
         </Link>
       </div>
 
-      <div className="mx-auto mt-10 grid w-full gap-10 sm:mt-15 sm:grid-cols-[repeat(auto-fit,minmax(240px,1fr))] sm:gap-x-5 sm:gap-y-12 md:grid-cols-[repeat(auto-fit,minmax(303px,1fr))] 2xl:grid-cols-[repeat(auto-fit,minmax(400px,1fr))] 2xl:gap-x-8 2xl:gap-y-17.5">
+      <div className="mx-auto mt-10 grid w-full gap-10 sm:mt-15 sm:grid-cols-[repeat(auto-fit,minmax(240px,1fr))] sm:gap-x-5 sm:gap-y-12 md:grid-cols-[repeat(auto-fit,minmax(303px,1fr))] xl:grid-cols-[repeat(auto-fit,minmax(350px,1fr))] 2xl:grid-cols-[repeat(auto-fit,minmax(400px,1fr))] 2xl:gap-x-8 2xl:gap-y-17.5">
         {<Project limit={6} />}
       </div>
     </section>
