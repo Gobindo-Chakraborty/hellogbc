@@ -6,7 +6,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="mx-auto mt-17.5 w-11/12 max-w-379 scroll-mt-24 sm:mt-50"
+      className="mx-auto mt-25 w-11/12 max-w-379 scroll-mt-25 max-sm:max-w-116.5 sm:w-10/12 2xl:mt-50"
     >
       <div className="relative">
         <div>
@@ -24,7 +24,7 @@ export default function Projects() {
 
         <Link
           href="/projects"
-          className="absolute top-0 right-0 flex shrink-0 items-center gap-1.25 sm:mt-15.5 sm:gap-3"
+          className="absolute top-0 right-0 flex shrink-0 items-center gap-1.25 sm:gap-3 lg:mt-15.5"
         >
           <span className="text-light-blue text-[13px] sm:text-base">
             View All Projects
@@ -33,7 +33,7 @@ export default function Projects() {
         </Link>
       </div>
 
-      <div className="mt-7.5 flex flex-wrap gap-10 sm:mt-15 sm:justify-center sm:gap-x-8 sm:gap-y-17.5">
+      <div className="mx-auto mt-10 grid w-full gap-10 sm:mt-15 sm:grid-cols-[repeat(auto-fit,minmax(240px,1fr))] sm:gap-x-5 sm:gap-y-12 md:grid-cols-[repeat(auto-fit,minmax(303px,1fr))] 2xl:grid-cols-[repeat(auto-fit,minmax(400px,1fr))] 2xl:gap-x-8 2xl:gap-y-17.5">
         {<Project limit={6} />}
       </div>
     </section>
