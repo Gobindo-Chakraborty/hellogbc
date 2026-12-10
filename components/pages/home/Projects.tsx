@@ -6,7 +6,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="mx-auto mt-25 w-11/12 max-w-379 scroll-mt-25 max-sm:max-w-116.5 sm:w-10/12 2xl:mt-50"
+      className="mx-auto mt-25 w-11/12 max-w-379 scroll-mt-25 max-sm:max-w-116.5 sm:w-10/12 lg:w-11/12 2xl:mt-50"
     >
       <div className="relative">
         <div>

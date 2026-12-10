@@ -24,18 +24,21 @@ import Vitest from "@/components/icons/Vitest";
 
 export default function Skills() {
   return (
-    <section className="mx-auto w-11/12 scroll-mt-24" id="skills">
-      <p className="text-light-blue text-[13px] uppercase sm:text-[20px]">
+    <section
+      className="mx-auto w-11/12 scroll-mt-25 max-sm:max-w-116.5 sm:w-10/12"
+      id="skills"
+    >
+      <p className="text-light-blue text-[clamp(13px,5vw,20px)] uppercase sm:text-[20px]">
         Skills
       </p>
-      <h2 className="text-light-text mt-2.5 text-[15px] font-bold sm:text-[28px]">
+      <h2 className="text-light-text mt-2.5 text-[clamp(15px,4.5vw,24px)] font-bold sm:text-[28px] lg:text-[clamp(15px,2vw,28px)]">
         Technologies and tools I work with
       </h2>
-      <p className="text-primary-text mt-3.75 max-w-149 leading-[150%] sm:text-[20px]">
+      <p className="text-primary-text mt-3.75 leading-[150%] sm:text-[20px] lg:max-w-149 lg:max-2xl:text-[1rem]">
         Beyond coding, I work with tools like Figma and Adobe software to create
         better user experiences and visual designs.
       </p>
-      <div className="mt-10 sm:mt-15">
+      <div className="mt-10 sm:mt-15 lg:max-2xl:mt-10">
         <div className="flex gap-2.5 sm:gap-4.5">
           <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
             <FrontendIcon className="text-primary-text h-auto w-6.5 sm:w-8.25" />
@@ -68,7 +71,7 @@ export default function Skills() {
           </div>
         </div>
 
-        <div className="mt-8.75 flex gap-2.5 sm:mt-7.5 sm:gap-4.5">
+        <div className="mt-8.75 flex gap-2.5 sm:mt-15 sm:gap-4.5 lg:mt-7.5">
           <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
             <BackendIcon className="text-primary-text h-6.25 w-auto sm:h-7.75" />
           </div>
@@ -88,7 +91,7 @@ export default function Skills() {
           </div>
         </div>
 
-        <div className="mt-8.75 flex gap-2.5 sm:mt-7.5 sm:gap-4.5">
+        <div className="mt-8.75 flex gap-2.5 sm:mt-15 sm:gap-4.5 lg:mt-7.5">
           <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
             <OtherToolsIcon className="text-primary-text h-auto w-5.75 sm:w-7" />
           </div>

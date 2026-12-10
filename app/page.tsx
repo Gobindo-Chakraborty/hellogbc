@@ -8,9 +8,9 @@ export default function Home() {
     <>
       <Hero />
       <Projects />
-      <div className="mx-auto mt-20 mb-24.25 flex max-w-379 flex-col gap-25 sm:mt-50 sm:mb-22 sm:flex-row">
+      <div className="mx-auto mt-25 mb-24.25 flex max-w-379 flex-col gap-25 sm:mb-22 lg:w-11/12 lg:flex-row lg:gap-10 xl:gap-17 2xl:mt-50 2xl:gap-25">
         <About />
-        <div className="bg-secondary-border hidden w-px self-stretch sm:block" />
+        <div className="bg-secondary-border hidden w-px self-stretch lg:block" />
         <Skills />
       </div>
     </>
