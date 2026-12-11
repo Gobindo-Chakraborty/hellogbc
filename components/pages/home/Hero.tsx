@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="relative mx-auto max-w-116.5 shrink-0 sm:mx-0 sm:w-73.5 md:w-92 lg:w-94.5 2xl:w-116.5">
           <div className="bg-gradient-blur absolute -z-10 mt-[53.87%] h-[67.53%] min-w-full rounded-full blur-[100px]"></div>
           <Image
-            className="bg-primary-bg"
+            className="from-profile-bg-top to-profile-bg-bottom bg-linear-to-b"
             src="/assets/images/gbc-profile.png"
             alt="GBC Profile Picture"
             width={1231}
@@ -48,7 +48,7 @@ export default function Hero() {
               href="#about"
               className="bg-light-blue flex w-full items-center justify-center gap-2.5 rounded-full px-1 py-2.5 max-sm:h-14 sm:max-w-64.5 sm:gap-4.25 2xl:py-3.75"
             >
-              <PauseIcon className="text-light-text h-4.5 w-auto shrink-0 sm:h-5" />
+              <PauseIcon className="text-pause-icon h-4.5 w-auto shrink-0 sm:h-5" />
               <span className="text-secondary-bg text-[17px] font-semibold">
                 Watch Introduction
               </span>
@@ -58,7 +58,7 @@ export default function Hero() {
               href="#projects"
               className="border-light-blue flex w-full items-center justify-center gap-2.25 rounded-full border-2 px-1 py-2.5 max-sm:h-14 sm:max-w-64.5 2xl:py-3.75"
             >
-              <span className="text-primary-text text-[17px] font-semibold">
+              <span className="text-header-text text-[17px] font-semibold">
                 View My Projects
               </span>
               <ArrowRight className="text-light-blue h-auto w-2.5 shrink-0 sm:w-3.25" />
@@ -68,25 +68,25 @@ export default function Hero() {
           <div className="xs:justify-between mt-[clamp(35px,8vw,50px)] flex w-full max-w-130 gap-5 max-lg:flex-wrap sm:mt-12.5 lg:max-2xl:mt-5">
             <div className="flex items-center gap-[0.385em] sm:gap-2.5">
               <React className="h-auto w-[clamp(15px,4vw,28px)]" />
-              <span className="text-[clamp(10px,3vw,13px)] font-normal">
+              <span className="text-hero-icon-text text-[clamp(10px,3vw,13px)] font-normal">
                 React
               </span>
             </div>
             <div className="flex items-center gap-[0.385em] sm:gap-2.5">
               <NextJSCircle className="h-auto w-[clamp(15px,4vw,28px)]" />
-              <span className="text-[clamp(10px,3vw,13px)] font-normal">
+              <span className="text-hero-icon-text text-[clamp(10px,3vw,13px)] font-normal">
                 Next.js
               </span>
             </div>
             <div className="flex items-center gap-[0.385em] sm:gap-2.5">
               <NodeJSCircle className="h-auto w-[clamp(15px,4vw,28px)]" />
-              <span className="text-[clamp(10px,3vw,13px)] font-normal">
+              <span className="text-hero-icon-text text-[clamp(10px,3vw,13px)] font-normal">
                 Node.js
               </span>
             </div>
             <div className="flex items-center gap-[0.385em] sm:gap-2.5">
               <MongoDBCircle className="h-auto w-[clamp(15px,4vw,28px)]" />
-              <span className="text-[clamp(10px,3vw,13px)] font-normal">
+              <span className="text-hero-icon-text text-[clamp(10px,3vw,13px)] font-normal">
                 MongoDB
               </span>
             </div>
@@ -94,7 +94,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="border-secondary-border mx-auto mt-[clamp(50px,10vw,70px)] rounded-[10px] border border-l-5 py-4.25 pr-1.75 pl-4.5 max-sm:max-w-116.5 sm:w-full sm:py-5.75 sm:pr-4 sm:pl-7.5 lg:max-2xl:mt-14.5">
+      <div className="border-secondary-border bg-notice-bg mx-auto mt-[clamp(50px,10vw,70px)] rounded-[10px] border border-l-5 py-4.25 pr-1.75 pl-4.5 max-sm:max-w-116.5 sm:w-full sm:py-5.75 sm:pr-4 sm:pl-7.5 lg:max-2xl:mt-14.5">
         <p className="text-secondary-text text-[clamp(0.8125rem,3vw,1.25rem)] leading-[150%]">
           I’ve an 18 letters long name and it’s hard to spell. But you can call
           me <span className="text-status-text font-bold">Gobi</span> or in

@@ -14,7 +14,7 @@ export default function Project({ limit }: ProjectProps) {
   return displayedProjects.map((project) => (
     <div
       key={project.title}
-      className="border-secondary-border bg-secondary-bg grid max-w-121 grid-rows-[auto_1fr_auto] gap-5 rounded-[10px] border-2 px-2.75 pt-2.5 pb-3.75 sm:gap-5 2xl:px-6 2xl:pt-3.25 2xl:pb-6.5"
+      className="border-secondary-border bg-project-bg grid max-w-121 grid-rows-[auto_1fr_auto] gap-5 rounded-[10px] border-2 px-2.75 pt-2.5 pb-3.75 sm:gap-5 2xl:px-6 2xl:pt-3.25 2xl:pb-6.5"
     >
       <Image
         className="rounded-[7px]"
@@ -61,7 +61,7 @@ export default function Project({ limit }: ProjectProps) {
 
       <div className="flex flex-1 items-center gap-12.5 pt-2 sm:gap-8 lg:ml-2.5 lg:gap-18.25">
         <a
-          className="text-light-blue-soft flex items-center gap-1.25 md:gap-2"
+          className="text-live-site flex items-center gap-1.25 md:gap-2"
           href={project.liveUrl}
           target="_blank"
         >

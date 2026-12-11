@@ -40,8 +40,8 @@ export default function Skills() {
       </p>
       <div className="mt-10 sm:mt-15 lg:max-2xl:mt-10">
         <div className="flex gap-2.5 sm:gap-4.5">
-          <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
-            <FrontendIcon className="text-primary-text h-auto w-6.5 sm:w-8.25" />
+          <div className="bg-tech-group-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
+            <FrontendIcon className="text-tech-group-icon h-auto w-6.5 sm:w-8.25" />
           </div>
           <div>
             <h3 className="text-light-text text-[13px] font-semibold sm:text-[17px]">
@@ -72,8 +72,8 @@ export default function Skills() {
         </div>
 
         <div className="mt-8.75 flex gap-2.5 sm:mt-15 sm:gap-4.5 lg:mt-7.5">
-          <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
-            <BackendIcon className="text-primary-text h-6.25 w-auto sm:h-7.75" />
+          <div className="bg-tech-group-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
+            <BackendIcon className="text-tech-group-icon h-6.25 w-auto sm:h-7.75" />
           </div>
           <div>
             <h3 className="text-light-text text-[13px] font-semibold sm:text-[17px]">
@@ -92,8 +92,8 @@ export default function Skills() {
         </div>
 
         <div className="mt-8.75 flex gap-2.5 sm:mt-15 sm:gap-4.5 lg:mt-7.5">
-          <div className="bg-bright-light-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
-            <OtherToolsIcon className="text-primary-text h-auto w-5.75 sm:w-7" />
+          <div className="bg-tech-group-bg flex h-12.5 w-13 shrink-0 items-center justify-center rounded-[10px] sm:h-15.5 sm:w-16.25 sm:rounded-[15px]">
+            <OtherToolsIcon className="text-tech-group-icon h-auto w-5.75 sm:w-7" />
           </div>
           <div>
             <h3 className="text-light-text text-[13px] font-semibold sm:text-[17px]">

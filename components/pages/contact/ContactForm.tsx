@@ -11,7 +11,7 @@ export default function ContactForm() {
   return (
     <section className="w-full max-w-204.75">
       <form
-        className="bg-secondary-bg border-bright-light-border rounded-[10px] border px-3.75 pt-5 pb-7.5 sm:rounded-[20px] sm:px-11.25 sm:pt-12 sm:pb-12"
+        className="bg-secondary-bg border-secondary-border rounded-[10px] border px-3.75 pt-5 pb-7.5 sm:rounded-[20px] sm:px-11.25 sm:pt-12 sm:pb-12"
         action={sendEmail}
       >
         <div className="flex gap-3.75 sm:gap-6.25">
@@ -35,7 +35,7 @@ export default function ContactForm() {
             >
               Your Name
             </label>
-            <div className="bg-primary-bg border-bright-light-border flex items-center gap-3.75 rounded-[10px] border p-4.25 sm:gap-5 sm:rounded-[15px] sm:px-5.5 sm:py-5.25">
+            <div className="bg-primary-bg border-secondary-border flex items-center gap-3.75 rounded-[10px] border p-4.25 sm:gap-5 sm:rounded-[15px] sm:px-5.5 sm:py-5.25">
               <ProfileIcon className="text-light-blue-soft h-4 w-auto shrink-0 sm:h-5.5" />
               <input
                 className="placeholder:text-secondary-text text-light-text w-full text-[15px] leading-[100%] outline-none placeholder:text-base placeholder:text-[15px] placeholder:leading-[100%] sm:text-base"
@@ -55,7 +55,7 @@ export default function ContactForm() {
             >
               Email Address
             </label>
-            <div className="bg-primary-bg border-bright-light-border flex items-center gap-3.75 rounded-[10px] border p-4.25 sm:gap-5 sm:rounded-[15px] sm:px-5.5 sm:py-5.25">
+            <div className="bg-primary-bg border-secondary-border flex items-center gap-3.75 rounded-[10px] border p-4.25 sm:gap-5 sm:rounded-[15px] sm:px-5.5 sm:py-5.25">
               <MailIcon className="text-light-blue-soft h-4 w-auto shrink-0 sm:h-5.5" />
               <input
                 className="placeholder:text-secondary-text text-light-text w-full text-[15px] leading-[100%] outline-none placeholder:text-base placeholder:text-[15px] placeholder:leading-[100%] sm:text-base"
@@ -75,7 +75,7 @@ export default function ContactForm() {
             >
               Message
             </label>
-            <div className="bg-primary-bg border-bright-light-border flex items-center gap-3.75 rounded-[10px] border p-4.25 sm:gap-5 sm:rounded-[15px] sm:px-5.5 sm:py-5.25">
+            <div className="bg-primary-bg border-secondary-border flex items-center gap-3.75 rounded-[10px] border p-4.25 sm:gap-5 sm:rounded-[15px] sm:px-5.5 sm:py-5.25">
               <MessageIcon className="text-light-blue-soft h-4 w-auto shrink-0 self-start sm:h-5.5" />
               <textarea
                 className="placeholder:text-secondary-text text-light-text -mt-0.75 w-full resize-none overflow-hidden text-[15px] leading-[150%] outline-none placeholder:text-base placeholder:text-[15px] placeholder:leading-[150%] sm:text-base"

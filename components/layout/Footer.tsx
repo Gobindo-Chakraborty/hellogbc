@@ -6,7 +6,7 @@ import Twitter from "@/components/icons/Twitter";
 
 export default function Footer() {
   return (
-    <footer className="bg-secondary-darker-bg border-secondary-border w-full border-t-2">
+    <footer className="bg-secondary-darker-bg border-secondary-border text-header-text w-full border-t-2">
       <div className="mx-auto mt-10.25 mb-10 grid w-11/12 max-w-384 grid-cols-1 items-center gap-7 text-center sm:gap-9 md:mt-10.5 md:mb-11 md:grid-cols-3">
         <p className="md:justify-self-start">
           &copy; <span className="font-bold">GBC</span> - 2026

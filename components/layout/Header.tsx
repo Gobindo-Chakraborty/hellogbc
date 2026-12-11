@@ -44,15 +44,15 @@ export default function Header() {
               {!mounted ? (
                 <span className="h-auto w-4.25 lg:w-5" />
               ) : isLightTheme ? (
-                <Moon className="text-secondary-text h-auto w-4.25 lg:w-5" />
+                <Moon className="text-header-icon h-auto w-4.25 lg:w-5" />
               ) : (
-                <Sun className="text-secondary-text h-auto w-4.25 lg:w-5" />
+                <Sun className="text-header-icon h-auto w-4.25 lg:w-5" />
               )}
             </button>
 
             <Link
               href={isContactPage ? "/" : "/contact"}
-              className="border-light-blue hidden cursor-pointer rounded-full border-2 px-2.75 py-1.5 text-xs font-bold sm:block md:px-3.25 md:py-2 md:text-[13px] lg:text-[14px] 2xl:px-4.75 2xl:py-3.25 2xl:text-base"
+              className="border-light-blue text-header-text hidden cursor-pointer rounded-full border-2 px-2.75 py-1.5 text-xs font-bold sm:block md:px-3.25 md:py-2 md:text-[13px] lg:text-[14px] 2xl:px-4.75 2xl:py-3.25 2xl:text-base"
             >
               {isContactPage ? "Go Home" : "Contact me"}
             </Link>
@@ -80,7 +80,7 @@ export default function Header() {
       <nav
         className={`bg-primary-bg/60 fixed inset-0 h-dvh backdrop-blur-3xl ${open ? "flex" : "hidden"} -z-1 items-center justify-center text-center font-bold sm:z-100 sm:mx-auto sm:mt-6 sm:flex sm:h-max sm:w-max sm:-translate-x-5 sm:bg-transparent sm:text-xs sm:backdrop-blur-none md:mt-6.5 md:translate-0 md:text-[13px] lg:text-[14px] 2xl:mt-8 2xl:text-base`}
       >
-        <ul className="flex flex-col gap-10 sm:flex-row lg:gap-12.5">
+        <ul className="text-header-text flex flex-col gap-10 sm:flex-row lg:gap-12.5">
           <li>
             <Link
               onClick={() => setOpen(false)}

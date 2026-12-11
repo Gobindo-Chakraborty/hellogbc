@@ -5,21 +5,46 @@
   --color-primary-bg: #050b11;
   --color-secondary-bg: #070f19;
   --color-secondary-darker-bg: #050b12;
+
   --color-soft-light-bg: #0b1a27;
   --color-bright-light-bg: #092641;
-  --color-darker-blue-bg: #021426;
+
+  --color-contact-icon-bg: #021426;
+  --color-contact-icon: #6bb9e3;
+  --color-contact-border: #0b4263;
+
+  --color-profile-bg-bottom: #050b11;
+  --color-profile-bg-top: #050b11;
 
   --color-light-blue-soft: #6bb9e3;
   --color-light-blue: #2ca8fc;
+
+  --color-project-bg: #070f19;
+
+  --color-live-site: #6bb9e3;
+
+  --color-article-text: #b2cce6;
+  --color-article-soft-text: #60758f;
 
   --color-primary-text: #b2cce6;
   --color-secondary-text: #60758f;
   --color-light-text: #d9f3fd;
   --color-status-text: #608f62;
 
+  --color-tech-group-icon: #b2cce6;
+  --color-tech-group-bg: #092641;
+
+  --color-pause-icon: #d9f3fd;
+
+  --color-header-text: #b2cce6;
+  --color-header-icon: #60758f;
+  --color-hero-icon-text: #b2cce6;
+
   --color-primary-border: #0e1a25;
   --color-secondary-border: #152534;
   --color-bright-light-border: #0b4263;
+
+  --color-notice-bg: transparent;
 
   --color-gradient-blur: #1d3a57;
 
@@ -31,6 +56,43 @@
 }
 
 [data-theme="light"] {
-  --color-primary-bg: #e6e6e6;
-  --color-secondary-bg: #6b819b;
+  --color-primary-bg: #ffffff;
+  --color-secondary-bg: #f6f8fa;
+
+  --color-profile-bg-bottom: #c0d3e5;
+  --color-profile-bg-top: #ffffff;
+
+  --color-project-bg: transparent;
+
+  --color-header-icon: #60758f;
+
+  --color-primary-text: #59636e;
+  --color-secondary-text: #59636e;
+
+  --color-header-text: #1f2328;
+  --color-light-text: #1f2328;
+  --color-hero-icon-text: #1f2328;
+
+  --color-primary-border: #d1d9e0;
+  --color-secondary-border: #d1d9e0;
+
+  --color-notice-bg: #f6f8fa;
+
+  --color-live-site: #2ca8fc;
+
+  --color-soft-light-bg: #f6f8fa;
+
+  --color-tech-group-icon: #5392d8;
+  --color-tech-group-bg: #e4e4e4;
+
+  --color-secondary-darker-bg: #f6f8fa;
+
+  --color-article-text: #1f2328;
+  --color-article-soft-text: #868f97;
+
+  --color-contact-icon-bg: #f6f8fa;
+  --color-contact-icon: #6bb9e3;
+  --color-contact-border: #becfdf;
+
+  --color-gradient-blur: #c9daeb;
 }

@@ -37,7 +37,7 @@ export default function About() {
           type="button"
           className="border-light-blue flex cursor-pointer items-center justify-center gap-2.5 rounded-full border-2 py-4 pr-4.25 pl-5.25 max-sm:w-full sm:px-10.75 sm:py-4.75 lg:max-2xl:px-7 lg:max-2xl:py-3"
         >
-          <span className="text-primary-text text-[clamp(10px,4vw,17px)] font-semibold">
+          <span className="text-header-text text-[clamp(10px,4vw,17px)] font-semibold">
             Download Resume
           </span>
           <ArrowRight className="text-light-blue h-auto w-3.25 shrink-0 rotate-90" />
