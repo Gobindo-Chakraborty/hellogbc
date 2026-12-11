@@ -3,13 +3,10 @@ import Project from "@/components/ui/Project";
 
 export default function ProjectPage() {
   return (
-    <section
-      id="projects"
-      className="mx-auto mt-12.5 mb-20 w-11/12 max-w-379 pt-12.5 sm:mt-20 sm:mb-43 sm:pt-27.5"
-    >
+    <section className="mx-auto mt-12.5 mb-20 w-11/12 max-w-379 scroll-mt-25 pt-12.5 max-sm:max-w-116.5 sm:mt-15 sm:mb-39 sm:w-10/12 md:mt-16 lg:mt-17 lg:w-11/12 2xl:mt-20 2xl:mb-43 2xl:pt-27.5">
       <div className="relative">
         <div>
-          <p className="text-light-blue text-[13px] uppercase sm:text-[20px]">
+          <p className="text-light-blue text-[clamp(13px,5vw,20px)] uppercase">
             My Projects
           </p>
           <h2 className="text-light-text mt-2.5 text-[24px] font-bold sm:text-[38px]">
@@ -21,7 +18,7 @@ export default function ProjectPage() {
           </p>
         </div>
 
-        <div className="group absolute top-0 right-0 h-max w-max sm:mt-15.5">
+        <div className="group absolute top-0 right-0 mt-1 h-max w-max lg:mt-15.5">
           <button
             type="button"
             className="flex shrink-0 cursor-pointer items-center gap-1.25 sm:gap-2.5 sm:pb-3.25"
@@ -65,7 +62,7 @@ export default function ProjectPage() {
         </div>
       </div>
 
-      <div className="mt-7.5 flex flex-wrap gap-10 sm:mt-15 sm:justify-center sm:gap-x-8 sm:gap-y-17.5">
+      <div className="mx-auto mt-10 grid w-full gap-10 sm:mt-15 sm:grid-cols-[repeat(auto-fit,minmax(240px,1fr))] sm:gap-x-5 sm:gap-y-12 md:grid-cols-[repeat(auto-fit,minmax(303px,1fr))] xl:grid-cols-[repeat(auto-fit,minmax(350px,1fr))] 2xl:grid-cols-[repeat(auto-fit,minmax(400px,1fr))] 2xl:gap-x-8 2xl:gap-y-17.5">
         {<Project />}
       </div>
     </section>
