@@ -15,12 +15,12 @@ export default function ContactForm() {
         action={sendEmail}
       >
         <div className="flex gap-3.75 sm:gap-6.25">
-          <SendIcon className="text-light-blue-soft h-max w-6.5 shrink-0 sm:w-10.25" />
+          <SendIcon className="text-light-blue-soft h-max w-[clamp(26px,9vw,41px)] shrink-0" />
           <div className="flex flex-col gap-2.5">
-            <h2 className="text-light-text text-[20px] font-semibold sm:text-[30px]">
+            <h2 className="text-light-text text-[clamp(20px,7vw,30px)] font-semibold sm:text-[30px]">
               Send a Message
             </h2>
-            <p className="mr-6 max-w-115.5 text-[12px] leading-[150%] sm:text-[17px]">
+            <p className="mr-6 max-w-115.5 text-[clamp(12px,4vw,17px)] leading-[150%] sm:text-[17px]">
               Tell me about your project, opportunity, or just say hello. I’ll
               get back to you as soon as I can.
             </p>
