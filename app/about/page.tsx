@@ -3,11 +3,11 @@ import Link from "next/link";
 
 export default function AboutPage() {
   return (
-    <article className="mx-auto mt-12.5 w-11/12 pt-12.5 sm:mt-20 sm:mb-39 sm:pt-27.5">
-      <p className="text-light-blue text-[13px] uppercase sm:text-center sm:text-[20px]">
+    <article className="mx-auto mt-12.5 mb-20 w-11/12 max-w-236 scroll-mt-25 pt-12.5 sm:mt-15 sm:mb-39 sm:w-10/12 md:mt-16 lg:mt-17 2xl:pt-27.5">
+      <p className="text-light-blue uppercase sm:text-[clamp(13px,5vw,20px)]">
         About Me
       </p>
-      <h2 className="text-light mt-2.5 text-[15px] leading-[150%] font-bold sm:text-center sm:text-[38px]">
+      <h2 className="text-light mt-2.5 text-[clamp(15px,4.6vw,38px)] leading-[150%] font-bold sm:text-[clamp(15px,4.3vw,38px)]">
         My{" "}
         <Link className="text-light-blue-soft" href="#journey">
           Journey
@@ -18,58 +18,58 @@ export default function AboutPage() {
         </Link>{" "}
         - Unfiltered
       </h2>
-      <section className="mx-auto mt-10 flex max-w-236 flex-col gap-10 sm:mt-17.5 sm:flex-row sm:justify-between">
+      <section className="mt-10 flex flex-col gap-10 lg:mt-13 lg:flex-row lg:justify-between lg:gap-0 2xl:mt-17.5">
         <ul className="flex flex-col gap-5">
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Full Name :{" "}
             </span>
             Gobindo Chakraborty
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Date Of Birth :{" "}
             </span>
             02 March, 2003
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Nickname :{" "}
             </span>
             Gobi, GBC
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Father’s Name :{" "}
             </span>
             Khetish Chakraborty
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Mother’s Name :{" "}
             </span>
             Lakshmi Rani Chakraborty
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Website :{" "}
             </span>
             hellogbc.com
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Education :{" "}
             </span>
             SSC (10th grade)
           </li>
-          <li className="text-primary-text text-[14px] leading-[150%] font-normal sm:text-2xl">
+          <li className="text-primary-text text-[clamp(14px,4.1vw,20px)] leading-[150%] font-normal md:text-2xl">
             <span className="text-secondary-text font-semibold">
               Nationality :{" "}
             </span>
             Bangladeshi
           </li>
         </ul>
-        <div className="flex flex-col items-center">
+        <div className="flex flex-col">
           <Image
             className="border-light-blue h-auto max-w-80.25 rounded-[10px] border-2"
             src="/assets/images/gbc-profile-bio.jpg"
@@ -77,14 +77,11 @@ export default function AboutPage() {
             width={1944}
             height={2592}
           />
-          <p className="text-secondary-text mt-2 text-[10px] leading-[150%] italic sm:mt-2.5 sm:text-[14px]">
-            Height : 5 ft 7 in (170cm)
-          </p>
         </div>
       </section>
 
       <section
-        className="text-primary-text mx-auto mt-10 flex max-w-236 flex-col gap-5 leading-[150%] font-normal sm:mt-22.5 sm:gap-7.5 sm:text-2xl"
+        className="text-primary-text mt-10 flex scroll-mt-25 flex-col gap-5 text-[clamp(1rem,4.1vw,1.25rem)] leading-[150%] font-normal sm:mt-22.5 sm:gap-7.5 2xl:text-2xl"
         id="journey"
       >
         <h3 className="text-light-blue-soft font-bold">My Journey : </h3>
@@ -186,7 +183,7 @@ export default function AboutPage() {
       </section>
 
       <section
-        className="text-primary-text mx-auto mt-10 flex max-w-236 flex-col gap-5 leading-[150%] font-normal sm:mt-22.5 sm:gap-7.5 sm:text-2xl"
+        className="text-primary-text mt-10 flex scroll-mt-25 flex-col gap-5 leading-[150%] font-normal sm:mt-22.5 sm:gap-7.5 sm:text-2xl"
         id="perspective"
       >
         <h3 className="text-light-blue-soft font-bold">My Perspective : </h3>

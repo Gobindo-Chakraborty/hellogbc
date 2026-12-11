@@ -28,7 +28,7 @@ export default function Skills() {
       className="mx-auto w-11/12 scroll-mt-25 max-sm:max-w-116.5 sm:w-10/12"
       id="skills"
     >
-      <p className="text-light-blue text-[clamp(13px,5vw,20px)] uppercase sm:text-[20px]">
+      <p className="text-light-blue text-[clamp(13px,5vw,20px)] uppercase">
         Skills
       </p>
       <h2 className="text-light-text mt-2.5 text-[clamp(15px,4.5vw,24px)] font-bold sm:text-[28px] lg:text-[clamp(15px,2vw,28px)]">

@@ -10,7 +10,7 @@ export default function Projects() {
     >
       <div className="relative">
         <div>
-          <p className="text-light-blue text-[13px] uppercase sm:text-[20px]">
+          <p className="text-light-blue text-[clamp(13px,5vw,20px)] uppercase">
             My Projects
           </p>
           <h2 className="text-light-text mt-2.5 text-[24px] font-bold sm:text-[38px]">
@@ -24,7 +24,7 @@ export default function Projects() {
 
         <Link
           href="/projects"
-          className="absolute top-0 right-0 flex shrink-0 items-center gap-1.25 sm:gap-3 lg:mt-15.5"
+          className="absolute top-0 right-0 mt-1 flex shrink-0 items-center gap-1.25 sm:gap-3 lg:mt-15.5"
         >
           <span className="text-light-blue text-[13px] sm:text-base">
             View All Projects
