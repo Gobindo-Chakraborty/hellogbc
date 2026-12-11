@@ -15,7 +15,7 @@ export default function BackToTop() {
               behavior: "smooth",
             });
           }}
-          className="border-secondary-border bg-primary-bg/50 absolute right-0 bottom-0 cursor-pointer rounded-[3px] border"
+          className="border-secondary-border bg-primary-bg/50 absolute right-0 bottom-0 cursor-pointer rounded-full border"
         >
           <BackToTopIcon className="text-secondary-text mx-2 my-3 h-auto w-4.25 sm:mx-3 sm:my-4.25 sm:w-5.5" />
         </button>
